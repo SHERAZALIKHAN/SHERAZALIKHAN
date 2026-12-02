@@ -1,39 +1,91 @@
-## Hi, I'm Sheraz Khan 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:3B2A8C,100:512BD4&height=200&section=header&text=Sheraz%20Khan&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=.NET%20Developer%20%E2%80%A2%20XCL%20Technologies%20%E2%80%A2%20Karachi&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Sheraz Khan header"/>
 
-**.NET Developer at XCL Technologies** · Karachi, Pakistan
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Building+software+with+C%23+%26+.NET;ASP.NET+Core+%7C+Web+API+%7C+SQL+Server;Healthcare+%26+public+sector+systems;Open+to+new+opportunities+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</p>
 
-I build web applications and APIs on the Microsoft .NET stack, mostly for **healthcare and public sector** clients. I enjoy turning messy, paper-based processes into clean, reliable software that people use every day.
+<p align="center">
+  <a href="https://www.linkedin.com/in/sheraz-khan-646711316/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <img src="https://img.shields.io/badge/Location-Karachi,_PK-512BD4?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Karachi"/>
+  <img src="https://komarev.com/ghpvc/?username=SHERAZALIKHAN&style=for-the-badge&color=8B5CF6&label=Profile+Views" alt="Profile views"/>
+</p>
+
+---
+
+### 👨‍💻 About Me
+
+```csharp
+public class SherazKhan : Developer
+{
+    public string Role     => ".NET Developer";
+    public string Company  => "XCL Technologies";
+    public string Location => "Karachi, Pakistan";
+
+    public string[] Stack => new[]
+    {
+        "C#", ".NET Core", "ASP.NET Core", "ASP.NET MVC",
+        "Web API", "SQL Server", "EF Core", "Dapper", "LINQ"
+    };
+
+    public string Focus => "Turning paper-based processes into reliable software " +
+                           "for healthcare & public sector";
+
+    public bool OpenToWork => true;
+}
+```
 
 ### 🛠️ Tech Stack
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Web API](https://img.shields.io/badge/REST_API-0A66C2?style=for-the-badge&logo=swagger&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![EF Core](https://img.shields.io/badge/EF_Core-68217A?style=for-the-badge&logo=dotnet&logoColor=white)
-![Dapper](https://img.shields.io/badge/Dapper-555555?style=for-the-badge)
-![LINQ](https://img.shields.io/badge/LINQ-68217A?style=for-the-badge&logo=dotnet&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js,jquery,bootstrap,git,github,visualstudio,vscode&perline=11" alt="Skills"/>
+</p>
 
-### 🏥 Featured Work
+<p align="center">
+  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Web_API-0A66C2?style=flat-square&logo=swagger&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
+  <img src="https://img.shields.io/badge/EF_Core-68217A?style=flat-square&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Dapper-555555?style=flat-square"/>
+  <img src="https://img.shields.io/badge/LINQ-68217A?style=flat-square&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RDLC_Reports-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
+</p>
 
-**Hospital Management System – Sehwan Hospital** *(client project at XCL Technologies, private repository)*
+---
 
-A web-based Hospital Management System that digitizes the hospital's day-to-day operations.
+### 🏥 Featured Project
 
-- **Modules:** Patient registration, Wards, Laboratory tests & results, Medico-Legal Cases (MLC), Post-mortem, Stock & inventory (GRN, PO, issuance), Accounts & cash book, Employees
-- **Role-based access:** organizations, departments, designations, roles and page-level security
-- **Reporting:** printable reports (patients, lab, MLC, cash book, inventory) with RDLC / Report Viewer
-- **Built with:** ASP.NET MVC 5 (.NET Framework 4.8), C#, Entity Framework 6, SQL Server, jQuery, Bootstrap
+<table>
+<tr>
+<td>
 
-### 📫 Let's Connect
+#### Hospital Management System — Sehwan Hospital
+*Client project at XCL Technologies · private repository*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sheraz_Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sheraz-khan-646711316/)
+A web-based system that digitizes a hospital's day-to-day operations.
 
-💬 Open to new opportunities in Karachi and remote.
+| Area | What it covers |
+|---|---|
+| 🧑‍⚕️ **Patients** | Registration, wards, patient records |
+| 🧪 **Laboratory** | Lab registration, tests & results, audits |
+| ⚖️ **Medico-Legal** | MLC and post-mortem records |
+| 📦 **Inventory** | Stock, GRN, purchase orders, issuance |
+| 💰 **Accounts** | Cash book and account registers |
+| 🔐 **Security** | Roles, departments, designations, page-level access |
+| 📊 **Reports** | Printable RDLC reports across all modules |
+
+**Built with:** ASP.NET MVC 5 · C# · .NET Framework 4.8 · Entity Framework 6 · SQL Server · jQuery · Bootstrap
+
+</td>
+</tr>
+</table>
+
+---
+
+<p align="center">
+  💬 <b>Open to new opportunities in Karachi & remote.</b> Feel free to reach out on LinkedIn!
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,50:3B2A8C,100:0F172A&height=120&section=footer" width="100%" alt="footer"/>
