@@ -26,7 +26,8 @@ public class SherazKhan : Developer
     public string[] Stack => new[]
     {
         "C#", ".NET Core", "ASP.NET Core", "ASP.NET MVC",
-        "Web API", "SQL Server", "EF Core", "Dapper", "LINQ"
+        "Web API", "SQL Server", "EF Core", "Dapper", "LINQ",
+        "IIS Deployment"
     };
 
     public string Focus => "Turning paper-based processes into reliable software " +
@@ -50,6 +51,7 @@ public class SherazKhan : Developer
   <img src="https://img.shields.io/badge/EF_Core-68217A?style=flat-square&logo=dotnet&logoColor=white"/>
   <img src="https://img.shields.io/badge/Dapper-555555?style=flat-square"/>
   <img src="https://img.shields.io/badge/LINQ-68217A?style=flat-square&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/IIS_Deployment-0078D4?style=flat-square&logo=microsoft&logoColor=white"/>
   <img src="https://img.shields.io/badge/RDLC_Reports-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
 </p>
 
